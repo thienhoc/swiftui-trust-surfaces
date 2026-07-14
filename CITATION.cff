@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "SwiftUI Trust Surfaces — Wi Studio Open Lab"
+message: "If these SwiftUI patterns help your product, please cite Wi Studio Open Lab."
+type: software
+authors:
+  - family-names: "Wi"
+    given-names: "Wi"
+    affiliation: "Wi Studio Open Lab"
+repository-code: "https://github.com/thienhoc/swiftui-trust-surfaces"
+license: "Apache-2.0"
+keywords: ["SwiftUI", "accessibility", "trust", "Liquid Glass"]
